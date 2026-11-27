@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1795738146 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\teste.c
+	<stdio.h>
+	<stdlib.h>
+	"filme.h"
+
+1795739346 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\filme.h
+
+1795740329 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\filme.c
+	<stdio.h>
+	<stdlib.h>
+	"filme.h"
+
