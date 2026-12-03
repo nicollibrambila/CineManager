@@ -1,0 +1,40 @@
+Lista de ingressos
+1 Ingresso:
+Codigo: 1
+ID Sessao: 1
+Cliente: Nicolli 
+Fileira: H
+Coluna: 5
+Tipo: Inteira
+Valor pago: 45.00
+Forma de pagamento: Pix
+Data compra: 02/12/2026
+Horario compra: 19:06
+Status: Ativo
+
+2 Ingresso:
+Codigo: 2
+ID Sessao: 2
+Cliente: Ana
+Fileira: D
+Coluna: 5
+Tipo: Meia
+Valor pago: 20.00
+Forma de pagamento: Credito
+Data compra: 02/12/2026
+Horario compra: 19:06
+Status: Ativo
+
+3 Ingresso:
+Codigo: 3
+ID Sessao: 1
+Cliente: Nicolli
+Fileira: G
+Coluna: 6
+Tipo: Meia
+Valor pago: 22.50
+Forma de pagamento: Dinheiro
+Data compra: 02/12/2026
+Horario compra: 19:07
+Status: Cancelado
+

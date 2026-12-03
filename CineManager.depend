@@ -1,0 +1,89 @@
+# depslib dependency file v1.0
+1796245234 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\main.c
+	<stdio.h>
+	<stdlib.h>
+	"menu.h"
+
+1795738146 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\teste.c
+	<stdio.h>
+	<stdlib.h>
+	"filme.h"
+
+1796246237 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\filme.h
+
+1796248020 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\filme.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"filme.h"
+
+1796248020 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\sala.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"sala.h"
+
+1795819738 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\sala.h
+
+1795823049 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\tempo.c
+	"tempo.h"
+
+1795823033 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\tempo.h
+
+1796242298 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\ingresso.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"ingresso.h"
+
+1796237858 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\ingresso.h
+	"tempo.h"
+
+1796237864 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\vendaingresso.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"vendaIngresso.h"
+
+1796237867 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\vendaingresso.h
+	"ingresso.h"
+	"sessao.h"
+	"filme.h"
+
+1796248042 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\sessao.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"sessao.h"
+
+1796247184 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\sessao.h
+	"tempo.h"
+	"filme.h"
+	"sala.h"
+	"ingresso.h"
+
+1796237839 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\relatorio.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"relatorio.h"
+
+1796237840 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\relatorio.h
+	"ingresso.h"
+	"sessao.h"
+	"filme.h"
+
+1796249002 source:c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\menu.c
+	<stdio.h>
+	<stdlib.h>
+	"menu.h"
+
+1796245194 c:\users\intel\onedrive\documentos\santa helena\2 semestre\algoritmos e estrutura de dados ii\trabalho final\cinemanager\menu.h
+	"filme.h"
+	"sala.h"
+	"sessao.h"
+	"ingresso.h"
+	"vendaIngresso.h"
+	"relatorio.h"
+

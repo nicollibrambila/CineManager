@@ -1,0 +1,70 @@
+Lista de salas
+1 Sala:
+Numero: 1
+Fileiras: 10
+Colunas: 10
+Capacidade: 97
+Tipo: 2D
+Status: Disponivel
+Mapa:
+     1   2   3   4   5   6   7   8   9  10  
+ A  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ B  [L] [M] [L] [L] [L] [L] [L] [L] [L] [L] 
+ C  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ D  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ E  [L] [L] [L] [M] [L] [L] [L] [L] [L] [L] 
+ F  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ G  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ H  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ I  [L] [L] [L] [L] [L] [L] [L] [M] [L] [L] 
+ J  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+
+    ========================================
+    [ TELA DO CINEMA ]
+    Legenda: [L] Livre | [X] Ocupado | [M] Manutencao
+
+2 Sala:
+Numero: 2
+Fileiras: 8
+Colunas: 6
+Capacidade: 46
+Tipo: 3D
+Status: Ocupada
+Mapa:
+     1   2   3   4   5   6  
+ A  [L] [L] [L] [L] [L] [L] 
+ B  [L] [L] [L] [L] [L] [L] 
+ C  [L] [L] [L] [M] [L] [L] 
+ D  [L] [L] [L] [L] [L] [L] 
+ E  [L] [L] [L] [L] [L] [L] 
+ F  [L] [L] [L] [L] [M] [L] 
+ G  [L] [L] [L] [L] [L] [L] 
+ H  [L] [L] [L] [L] [L] [L] 
+
+    ========================
+    [ TELA DO CINEMA ]
+    Legenda: [L] Livre | [X] Ocupado | [M] Manutencao
+
+3 Sala:
+Numero: 3
+Fileiras: 9
+Colunas: 6
+Capacidade: 52
+Tipo: IMAX
+Status: Em manutencao
+Mapa:
+     1   2   3   4   5   6  
+ A  [L] [L] [L] [L] [M] [L] 
+ B  [L] [L] [L] [L] [L] [L] 
+ C  [L] [L] [L] [L] [L] [L] 
+ D  [L] [L] [L] [L] [L] [L] 
+ E  [L] [L] [L] [L] [L] [L] 
+ F  [L] [L] [L] [L] [L] [L] 
+ G  [L] [L] [L] [L] [L] [L] 
+ H  [L] [L] [L] [M] [L] [L] 
+ I  [L] [L] [L] [L] [L] [L] 
+
+    ========================
+    [ TELA DO CINEMA ]
+    Legenda: [L] Livre | [X] Ocupado | [M] Manutencao
+

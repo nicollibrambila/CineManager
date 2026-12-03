@@ -1,0 +1,26 @@
+==============================================================
+               RELATORIO GERENCIAL DO CINEMA                  
+==============================================================
+
+1. RESUMO GERAL
+Ingressos emitidos : 3 (Ativos: 2 | Cancelados: 1)
+Inteiras: 1 | Meias: 1
+Faturamento total  : R$ 65.00
+Valor cancelado    : R$ 22.50
+Ticket medio       : R$ 32.50
+
+2. FATURAMENTO POR FORMA DE PAGAMENTO
+- Dinheiro   | Qtd:    0 | R$      0.00 (0.0%)
+- Debito     | Qtd:    0 | R$      0.00 (0.0%)
+- Credito    | Qtd:    1 | R$     20.00 (30.8%)
+- Pix        | Qtd:    1 | R$     45.00 (69.2%)
+
+3. FATURAMENTO POR FILME
+- Cod 1 | Jogos Vorazes: Amanhecer na Colheita | Ingressos: 1 | Faturamento: R$ 45.00
+- Cod 2 | Kung Fu Panda | Ingressos: 0 | Faturamento: R$ 0.00
+- Cod 3 | Como treinar o seu dragao  | Ingressos: 1 | Faturamento: R$ 20.00
+
+4. OCUPACAO E FATURAMENTO POR SESSAO
+- Sessao 1 | Jogos Vorazes: Amanhecer na Colheita | Sala 1 | 12/12/2026 15:30 | Aberta | Ocupacao: 1/98 (1.0%) | Manut: 2 | R$ 45.00
+- Sessao 2 | Como treinar o seu dragao  | Sala 1 | 12/12/2026 18:30 | Aberta | Ocupacao: 1/98 (1.0%) | Manut: 2 | R$ 20.00
+- Sessao 3 | Jogos Vorazes: Amanhecer na Colheita | Sala 1 | 12/10/2026 15:30 | Cancelada | Ocupacao: 0/98 (0.0%) | Manut: 2 | R$ 0.00

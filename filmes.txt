@@ -1,0 +1,28 @@
+Lista de filmes
+1 Filme:
+Codigo: 1
+Titulo: Jogos Vorazes: Amanhecer na Colheita
+Diretor: Francis Lawrence
+Genero: Acao
+Duracao (min): 158
+Classificacao: +16 anos
+Status: Em cartaz
+
+2 Filme:
+Codigo: 2
+Titulo: Kung Fu Panda
+Diretor: Mark Osborne e John Stevenson 
+Genero: Animacao
+Duracao (min): 92
+Classificacao: Livre
+Status: Fora de cartaz
+
+3 Filme:
+Codigo: 3
+Titulo: Como treinar o seu dragao 
+Diretor: Dean DeBlois
+Genero: Acao
+Duracao (min): 125
+Classificacao: +10 anos
+Status: Em cartaz
+

@@ -1,0 +1,85 @@
+Lista de sessoes
+1 Sessao:
+Codigo: 1
+Codigo filme: 1
+Numero sala: 1
+Data: 12/12/2026
+Horario: 15:30
+Valor ingresso: 45.00
+Fileiras: 10
+Colunas: 10
+Assentos disponiveis: 96
+Status: Aberta
+Mapa:
+     1   2   3   4   5   6   7   8   9  10  
+ A  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ B  [L] [M] [L] [L] [L] [L] [L] [L] [L] [L] 
+ C  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ D  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ E  [L] [L] [L] [M] [L] [L] [L] [L] [L] [L] 
+ F  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ G  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ H  [L] [L] [L] [L] [X] [L] [L] [L] [L] [L] 
+ I  [L] [L] [L] [L] [L] [L] [L] [M] [L] [L] 
+ J  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+
+    ========================================
+    [ TELA DO CINEMA ]
+    Legenda: [L] Livre | [X] Ocupado | [M] Manutencao
+
+2 Sessao:
+Codigo: 2
+Codigo filme: 3
+Numero sala: 1
+Data: 12/12/2026
+Horario: 18:30
+Valor ingresso: 40.00
+Fileiras: 10
+Colunas: 10
+Assentos disponiveis: 96
+Status: Aberta
+Mapa:
+     1   2   3   4   5   6   7   8   9  10  
+ A  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ B  [L] [M] [L] [L] [L] [L] [L] [L] [L] [L] 
+ C  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ D  [L] [L] [L] [L] [X] [L] [L] [L] [L] [L] 
+ E  [L] [L] [L] [M] [L] [L] [L] [L] [L] [L] 
+ F  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ G  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ H  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ I  [L] [L] [L] [L] [L] [L] [L] [M] [L] [L] 
+ J  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+
+    ========================================
+    [ TELA DO CINEMA ]
+    Legenda: [L] Livre | [X] Ocupado | [M] Manutencao
+
+3 Sessao:
+Codigo: 3
+Codigo filme: 1
+Numero sala: 1
+Data: 12/10/2026
+Horario: 15:30
+Valor ingresso: 45.00
+Fileiras: 10
+Colunas: 10
+Assentos disponiveis: 97
+Status: Cancelada
+Mapa:
+     1   2   3   4   5   6   7   8   9  10  
+ A  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ B  [L] [M] [L] [L] [L] [L] [L] [L] [L] [L] 
+ C  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ D  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ E  [L] [L] [L] [M] [L] [L] [L] [L] [L] [L] 
+ F  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ G  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ H  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+ I  [L] [L] [L] [L] [L] [L] [L] [M] [L] [L] 
+ J  [L] [L] [L] [L] [L] [L] [L] [L] [L] [L] 
+
+    ========================================
+    [ TELA DO CINEMA ]
+    Legenda: [L] Livre | [X] Ocupado | [M] Manutencao
+
